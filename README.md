@@ -1,0 +1,53 @@
+# NET Centric Computing (CSC367) exam preparation
+
+Start with [how to score 50+](00-Start-Here/1-how-to-score-50-plus.md) and [how deep to know each topic](00-Start-Here/5-how-deep-to-know.md), then follow the [3-day plan](00-Start-Here/2-three-day-plan.md).
+
+Official syllabus: [CSC367 on hamrocsit](https://hamrocsit.com/semester/sixth/ncc/syllabus/). Past questions: [question bank](https://hamrocsit.com/semester/sixth/ncc/question-bank/).
+
+| Unit guide | Hours | Past questions | Hard mock | Mock answers | Quick revision |
+| --- | --- | --- | --- | --- | --- |
+| [1. C# language preliminaries](Unit-1-CSharp-Basics/1-guide.md) | 8 | [past](Unit-1-CSharp-Basics/2-past-questions.md) | [questions](Unit-1-CSharp-Basics/3-mock-questions.md) | [answers](Unit-1-CSharp-Basics/4-mock-answers.md) | [revise](Unit-1-CSharp-Basics/5-quick-revision.md) |
+| [2. Introduction to ASP.NET](Unit-2-Intro-ASPNET/1-guide.md) | 3 | [past](Unit-2-Intro-ASPNET/2-past-questions.md) | [questions](Unit-2-Intro-ASPNET/3-mock-questions.md) | [answers](Unit-2-Intro-ASPNET/4-mock-answers.md) | [revise](Unit-2-Intro-ASPNET/5-quick-revision.md) |
+| [3. HTTP and ASP.NET Core](Unit-3-HTTP-and-ASPNET-Core/1-guide.md) | 3 | [past](Unit-3-HTTP-and-ASPNET-Core/2-past-questions.md) | [questions](Unit-3-HTTP-and-ASPNET-Core/3-mock-questions.md) | [answers](Unit-3-HTTP-and-ASPNET-Core/4-mock-answers.md) | [revise](Unit-3-HTTP-and-ASPNET-Core/5-quick-revision.md) |
+| [4. ASP.NET Core MVC applications](Unit-4-MVC-Applications/1-guide.md) | 10 | [past](Unit-4-MVC-Applications/2-past-questions.md) | [questions](Unit-4-MVC-Applications/3-mock-questions.md) | [answers](Unit-4-MVC-Applications/4-mock-answers.md) | [revise](Unit-4-MVC-Applications/5-quick-revision.md) |
+| [5. Working with databases](Unit-5-Databases/1-guide.md) | 6 | [past](Unit-5-Databases/2-past-questions.md) | [questions](Unit-5-Databases/3-mock-questions.md) | [answers](Unit-5-Databases/4-mock-answers.md) | [revise](Unit-5-Databases/5-quick-revision.md) |
+| [6. State management](Unit-6-State-Management/1-guide.md) | 4 | [past](Unit-6-State-Management/2-past-questions.md) | [questions](Unit-6-State-Management/3-mock-questions.md) | [answers](Unit-6-State-Management/4-mock-answers.md) | [revise](Unit-6-State-Management/5-quick-revision.md) |
+| [7. Client-side development](Unit-7-Client-Side/1-guide.md) | 4 | [past](Unit-7-Client-Side/2-past-questions.md) | [questions](Unit-7-Client-Side/3-mock-questions.md) | [answers](Unit-7-Client-Side/4-mock-answers.md) | [revise](Unit-7-Client-Side/5-quick-revision.md) |
+| [8. Securing applications](Unit-8-Security/1-guide.md) | 5 | [past](Unit-8-Security/2-past-questions.md) | [questions](Unit-8-Security/3-mock-questions.md) | [answers](Unit-8-Security/4-mock-answers.md) | [revise](Unit-8-Security/5-quick-revision.md) |
+| [9. Hosting and deployment](Unit-9-Hosting-Deployment/1-guide.md) | 2 | [past](Unit-9-Hosting-Deployment/2-past-questions.md) | [questions](Unit-9-Hosting-Deployment/3-mock-questions.md) | [answers](Unit-9-Hosting-Deployment/4-mock-answers.md) | [revise](Unit-9-Hosting-Deployment/5-quick-revision.md) |
+
+## For each unit
+
+1. Read `1-guide.md` and write its programs by hand.
+2. Answer `2-past-questions.md` without looking. These matter most.
+3. Try `3-mock-questions.md`, then check `4-mock-answers.md`.
+4. Read `5-quick-revision.md` the night before.
+
+Short on time? Finish steps 1 and 2 for every unit before doing any hard mock.
+
+## Hands-on notes (what we built and learned)
+
+Every syllabus topic, unit by unit. Each topic has its concepts (long form first, Laravel comparison, exam definition), then quick checks, the past questions on it with model answers, and hard questions. Answers are hidden in collapsible blocks. Sections marked ⏳ haven't been discussed in a lesson yet.
+
+| Unit | Notes | Already discussed | Still ⏳ |
+| --- | --- | --- | --- |
+| 1. C# | [notes](Unit-1-CSharp-Basics/9-hands-on-notes.md) | §1–7: delegates/events, generics, LINQ, exceptions, attributes | Part 2, §8–17 |
+| 2. Intro to ASP.NET | [notes](Unit-2-Intro-ASPNET/7-hands-on-notes.md) | – | all |
+| 3. HTTP and ASP.NET Core | [notes](Unit-3-HTTP-and-ASPNET-Core/7-hands-on-notes.md) | §1–9 | Part 2, §10–14 |
+| 4. MVC applications | [notes](Unit-4-MVC-Applications/7-hands-on-notes.md) | §1–15: CRUD, binding, validation, PRG, DI | Part 2, §16–22 |
+| 5. Databases | [notes](Unit-5-Databases/7-hands-on-notes.md) | – | all |
+| 6. State management | [notes](Unit-6-State-Management/7-hands-on-notes.md) | – | all |
+| 7. Client side | [notes](Unit-7-Client-Side/7-hands-on-notes.md) | – | all |
+| 8. Security | [notes](Unit-8-Security/7-hands-on-notes.md) | – | all |
+| 9. Hosting and deployment | [notes](Unit-9-Hosting-Deployment/7-hands-on-notes.md) | – | all |
+
+## Full papers
+
+- [Mock exam 1](Full-Mock-Exams/mock-exam-1.md)
+- [Mock exam 2](Full-Mock-Exams/mock-exam-2.md)
+- [Answer key](Full-Mock-Exams/answer-key.md)
+
+## Also here
+
+- [All past questions by year](00-Start-Here/3-all-past-questions.md)
+- [Final checklist](00-Start-Here/4-final-checklist.md)

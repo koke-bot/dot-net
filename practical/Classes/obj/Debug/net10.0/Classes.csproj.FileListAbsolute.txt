@@ -1,0 +1,14 @@
+/var/www/html/sixth_sem/dot_net/practical/Classes/bin/Debug/net10.0/Classes
+/var/www/html/sixth_sem/dot_net/practical/Classes/bin/Debug/net10.0/Classes.deps.json
+/var/www/html/sixth_sem/dot_net/practical/Classes/bin/Debug/net10.0/Classes.runtimeconfig.json
+/var/www/html/sixth_sem/dot_net/practical/Classes/bin/Debug/net10.0/Classes.dll
+/var/www/html/sixth_sem/dot_net/practical/Classes/bin/Debug/net10.0/Classes.pdb
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.AssemblyInfoInputs.cache
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.AssemblyInfo.cs
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.csproj.CoreCompileInputs.cache
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.dll
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/refint/Classes.dll
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.pdb
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/Classes.genruntimeconfig.cache
+/var/www/html/sixth_sem/dot_net/practical/Classes/obj/Debug/net10.0/ref/Classes.dll

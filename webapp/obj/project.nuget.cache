@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "PfMxsocFq7E=",
+  "success": true,
+  "projectFilePath": "/var/www/html/sixth_sem/dot_net/webapp/webapp.csproj",
+  "expectedPackageFiles": [
+    "/home/sauga-san/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.16/microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

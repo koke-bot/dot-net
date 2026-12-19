@@ -1,0 +1,14 @@
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.AssemblyInfoInputs.cache
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.AssemblyInfo.cs
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.csproj.CoreCompileInputs.cache
+/var/www/html/sixth_sem/dot_net/practical/Unit1/bin/Debug/net8.0/Unit1
+/var/www/html/sixth_sem/dot_net/practical/Unit1/bin/Debug/net8.0/Unit1.deps.json
+/var/www/html/sixth_sem/dot_net/practical/Unit1/bin/Debug/net8.0/Unit1.runtimeconfig.json
+/var/www/html/sixth_sem/dot_net/practical/Unit1/bin/Debug/net8.0/Unit1.dll
+/var/www/html/sixth_sem/dot_net/practical/Unit1/bin/Debug/net8.0/Unit1.pdb
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.dll
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/refint/Unit1.dll
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.pdb
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/Unit1.genruntimeconfig.cache
+/var/www/html/sixth_sem/dot_net/practical/Unit1/obj/Debug/net8.0/ref/Unit1.dll

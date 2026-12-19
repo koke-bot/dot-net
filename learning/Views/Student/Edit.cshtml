@@ -1,0 +1,16 @@
+@model Student 
+
+<form asp-action="Edit" method="POST">
+
+   <div asp-validation-summary="All" style="color:red"></div>
+
+    <label asp-for="Name"></label>
+    <input asp-for="Name" value="@Model.Name">
+      <span asp-validation-for="Name" style="color: red;"></span>
+
+    <label asp-for="Age"></label>
+    <input asp-for="Age" value="@Model.Age">
+      <span asp-validation-for="Name" style="color: red;"></span>
+    
+    <button type="Submit">Submit</button>
+</form>
