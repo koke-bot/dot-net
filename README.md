@@ -2,7 +2,7 @@
 
 Start with [how to score 50+](00-Start-Here/1-how-to-score-50-plus.md) and [how deep to know each topic](00-Start-Here/5-how-deep-to-know.md), then follow the [3-day plan](00-Start-Here/2-three-day-plan.md).
 
-**Short on time?** Read [exam focus](00-Start-Here/6-exam-focus.md): what the past papers repeat, what is likely next, and only the must-know answers for every unit.
+**Short on time?** Read [exam focus](00-Start-Here/6-exam-focus.md) (what the past papers repeat and what is likely next), then the [exam answers for each unit](00-Start-Here/exam-answers/unit-1.md) (every past question with a ready-to-write answer).
 
 Official syllabus: [CSC367 on hamrocsit](https://hamrocsit.com/semester/sixth/ncc/syllabus/). Past questions: [question bank](https://hamrocsit.com/semester/sixth/ncc/question-bank/).
 
@@ -55,3 +55,6 @@ Every syllabus topic, unit by unit. Each topic has its concepts (long form first
 - [Final checklist](00-Start-Here/4-final-checklist.md)
 - [Exam focus: analysis + must-know answers](00-Start-Here/6-exam-focus.md)
 - [Units 2 and 9: exam focus](00-Start-Here/7-units-2-and-9-focus.md)
+- [Unit 5: exam answers only](00-Start-Here/8-unit-5-exam-answers.md)
+- [Long questions only (Section A): past, pattern, must-know programs](00-Start-Here/9-long-questions.md)
+- **Exam answers only, unit by unit** (every past question with a ready-to-write answer, plus a last-minute card): [Unit 1](00-Start-Here/exam-answers/unit-1.md) · [Unit 2](00-Start-Here/exam-answers/unit-2.md) · [Unit 3](00-Start-Here/exam-answers/unit-3.md) · [Unit 4](00-Start-Here/exam-answers/unit-4.md) · [Unit 5](00-Start-Here/exam-answers/unit-5.md) · [Unit 6](00-Start-Here/exam-answers/unit-6.md) · [Unit 7](00-Start-Here/exam-answers/unit-7.md) · [Unit 8](00-Start-Here/exam-answers/unit-8.md) · [Unit 9](00-Start-Here/exam-answers/unit-9.md)
