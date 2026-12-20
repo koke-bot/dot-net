@@ -6,9 +6,9 @@ namespace learning.Controllers;
 
 public class StudentController : Controller
 {
-     private StudentService StudentService; 
+     private IStudentService StudentService; 
 
-    public StudentController(StudentService studentService)
+    public StudentController(IStudentService studentService)
     {
          StudentService = studentService;
     }

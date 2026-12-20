@@ -2,7 +2,7 @@ using learning.Models;
 
 namespace learning.Services; 
 
-public class StudentService
+public class StudentService : IStudentService
 {
     
       private  List<Student> students = new List<Student>()

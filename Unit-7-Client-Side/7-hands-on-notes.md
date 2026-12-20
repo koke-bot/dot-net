@@ -7,10 +7,10 @@ This unit has not been built in the `learning` app yet, so every topic below is 
 ## Contents
 
 1. [Client-side technologies](#1-client-side-technologies-) 👍
-2. [Why validate forms: client vs server](#2-why-validate-forms-client-vs-server-) ✅
-3. [jQuery form validation (and ASP.NET's unobtrusive validation)](#3-jquery-form-validation-and-aspnets-unobtrusive-validation-) ✅
+2. [Why validate forms: client vs server](#2-why-validate-forms-client-vs-server) ✅
+3. [jQuery form validation (and ASP.NET's unobtrusive validation)](#3-jquery-form-validation-and-aspnets-unobtrusive-validation) ✅
 4. [Validation in React](#4-validation-in-react-) 👍
-5. [Single page applications (SPA)](#5-single-page-applications-spa-) ✅
+5. [Single page applications (SPA)](#5-single-page-applications-spa) ✅
 6. [Angular vs React](#6-angular-vs-react-) 👍
 7. [Past questions, year by year](#7-past-questions-year-by-year)
 
@@ -155,7 +155,7 @@ $(document).ready(function () {
 
 ---
 
-## 2. Why validate forms: client vs server ⏳
+## 2. Why validate forms: client vs server
 
 > **Exam:** ✅ 2078 B7 (with React). Learn four reasons and the client vs server table; the key sentence is "client validation is for speed, server validation is for safety".
 
@@ -254,7 +254,7 @@ No JS needed, but limited messages and styling. `<form novalidate>` turns it off
 
 ---
 
-## 3. jQuery form validation (and ASP.NET's unobtrusive validation) ⏳
+## 3. jQuery form validation (and ASP.NET's unobtrusive validation)
 
 > **Exam:** ✅ 2081 B7, 2082 B8, 2079 A3 (part), 2080 A2 (part): **every paper from 2079 to 2082**. Learn one skeleton and adapt the fields. Also know that ASP.NET Core can generate the client checks from your data annotations.
 
@@ -709,7 +709,7 @@ The API from §1.5 with `[ApiController]` validates automatically. In the test, 
 
 ---
 
-## 5. Single page applications (SPA) ⏳
+## 5. Single page applications (SPA)
 
 > **Exam:** ✅ 2079 B6 (part), 2080 B12, 2082 B12 (part). Learn the definition, how it works with an ASP.NET Core Web API, the SPA vs MPA table, and pros/cons.
 

@@ -6,18 +6,18 @@ This unit has not been built in the `learning` app yet, so every topic below is 
 
 ## Contents
 
-1. [Why state management is needed (HTTP is stateless)](#1-why-state-management-is-needed-) ✅
-2. [Session state](#2-session-state-) ✅
-3. [TempData vs Session vs ViewData/ViewBag](#3-tempdata-vs-session-vs-viewdataviewbag-) 👍
+1. [Why state management is needed (HTTP is stateless)](#1-why-state-management-is-needed) ✅
+2. [Session state](#2-session-state) ✅
+3. [TempData vs Session vs ViewData/ViewBag](#3-tempdata-vs-session-vs-viewdataviewbag) 👍
 4. [HttpContext and caching](#4-httpcontext-and-caching-) 👍
-5. [Cookies](#5-cookies-) ✅
-6. [Query string and hidden fields](#6-query-string-and-hidden-fields-) ✅
-7. [The two-page program (P1 → P2)](#7-the-two-page-program-p1--p2-) ✅
+5. [Cookies](#5-cookies) ✅
+6. [Query string and hidden fields](#6-query-string-and-hidden-fields) ✅
+7. [The two-page program (P1 → P2)](#7-the-two-page-program-p1--p2) ✅
 8. [Past questions, year by year](#8-past-questions-year-by-year)
 
 ---
 
-## 1. Why state management is needed ⏳
+## 1. Why state management is needed
 
 > **Exam:** ✅ 2081 B6, 2080 A2 (part), 2079 B6 (part), 2078 A3 (part). Asked in four different years from four different angles. Learn: what "stateless" means, why it is a problem, and the client-side vs server-side table.
 
@@ -158,7 +158,7 @@ Stateless is a **design choice**, not a bug.
 
 ---
 
-## 2. Session state ⏳
+## 2. Session state
 
 > **Exam:** ✅ 2078 B9 (example), 2082 B10 (discuss). Learn the three setup lines, `SetString/GetString/SetInt32/GetInt32`, and how the session cookie links the browser to the data.
 
@@ -411,7 +411,7 @@ Student? last = HttpContext.Session.GetObject<Student>("lastStudent");
 
 ---
 
-## 3. TempData vs Session vs ViewData/ViewBag ⏳
+## 3. TempData vs Session vs ViewData/ViewBag
 
 > **Exam:** 👍 Model B9. Learn the lifetime of each and the "flash message after redirect" use of TempData.
 
@@ -733,7 +733,7 @@ The `[ResponseCache]` attribute above produced the header `Cache-Control: privat
 
 ---
 
-## 5. Cookies ⏳
+## 5. Cookies
 
 > **Exam:** ✅ 2079 A2 (part). Learn: what a cookie is, session vs persistent cookie, the write/read/delete code, the flags, and four uses.
 
@@ -882,7 +882,7 @@ string theme = Request.Cookies["theme"] ?? "light";     // default when missing
 
 ---
 
-## 6. Query string and hidden fields ⏳
+## 6. Query string and hidden fields
 
 > **Exam:** ✅ 2078 B12 (query string), 2080 B8 (creating hidden fields), 2081 B12 (hidden field). Learn how each is created and read, and the comparison table.
 
@@ -1020,7 +1020,7 @@ Both are **visible and editable**. In the test, a curl POST with `name=Hacker` t
 
 ---
 
-## 7. The two-page program (P1 → P2) ⏳
+## 7. The two-page program (P1 → P2)
 
 > **Exam:** ✅ 2082 B7. Write it both ways, query string and hidden field, from memory.
 

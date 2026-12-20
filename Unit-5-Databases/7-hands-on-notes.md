@@ -12,8 +12,8 @@ Every paper since 2078 has a database program. Learn **one ADO.NET program** and
 
 0. [From a list to a database](#0-from-a-list-to-a-database)
 1. [ADO.NET components; connected vs disconnected](#1-adonet-components-connected-vs-disconnected-) ✅
-2. [ADO.NET: read with a condition](#2-adonet-read-with-a-condition-) ✅
-3. [ADO.NET: insert and retrieve, with parameters](#3-adonet-insert-and-retrieve-with-parameters-) ✅
+2. [ADO.NET: read with a condition](#2-adonet-read-with-a-condition) ✅
+3. [ADO.NET: insert and retrieve, with parameters](#3-adonet-insert-and-retrieve-with-parameters) ✅
 4. [ORM and Entity Framework Core](#4-orm-and-entity-framework-core-) ✅
 5. [Data model and DbContext](#5-data-model-and-dbcontext-) 👍
 6. [Adding EF Core to a project (packages, connection string, scoped, migrations)](#6-adding-ef-core-to-a-project-) ✅
@@ -259,7 +259,7 @@ So the adapter keeps the connection open only for a short time, and lets the pro
 
 ---
 
-## 2. ADO.NET: read with a condition ⏳
+## 2. ADO.NET: read with a condition
 
 > **Exam:** ✅ 2079 B7 (MOVIE, genre "comedy"), 2082 A3 (BOOK, price over 1000). Learn the 6-step skeleton by heart; only the SQL and column names change.
 
@@ -487,7 +487,7 @@ int rows = cmd.ExecuteNonQuery();
 
 ---
 
-## 3. ADO.NET: insert and retrieve, with parameters ⏳
+## 3. ADO.NET: insert and retrieve, with parameters
 
 > **Exam:** ✅ 2081 A3. Learn `ExecuteNonQuery` for INSERT, `ExecuteScalar` to fetch one value, and **why parameters matter** (the same answer scores in Unit 8, SQL injection: 2078 A2, 2078 B10, 2079 B5, 2080 B7).
 

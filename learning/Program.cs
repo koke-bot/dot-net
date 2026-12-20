@@ -2,7 +2,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
-builder.Services.AddSingleton<learning.Services.StudentService>();
+builder.Services.AddSingleton<learning.Services.IStudentService, learning.Services.StudentService>();
 
 var app = builder.Build();
 

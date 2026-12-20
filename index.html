@@ -1,0 +1,36 @@
+<script>
+  $(document).read(function () {
+    $("#frm").submit(function (e) {
+      var validated = true;
+      $(".error").text("");
+
+      var userName = $("#name").val().trim();
+
+      if (userName === "") {
+        validated = false;
+        $("name-err").text("Name Is Required");
+      }
+
+      var password = $("#pass").val().trim();
+
+      if (password === "") {
+        validated = false;
+        $("pass-err").text("Password Is Required");
+      }else if(/^[a-zA-z]\d{8}$/.test(password)){
+           validated = false;
+        $("pass-err").text("Password Must Be of 8 characters long");
+      }
+
+      var phone = $("$phn").val();
+      if(/^\d{10}$/.test(phone)){
+        validated = false;
+        $("phn-err").text("Invalid Phone Number");
+      }
+  
+       if(!validated){
+         e.preventDefault();
+       }
+
+    });
+  });
+</script>

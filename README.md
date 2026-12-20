@@ -2,6 +2,8 @@
 
 Start with [how to score 50+](00-Start-Here/1-how-to-score-50-plus.md) and [how deep to know each topic](00-Start-Here/5-how-deep-to-know.md), then follow the [3-day plan](00-Start-Here/2-three-day-plan.md).
 
+**Short on time?** Read [exam focus](00-Start-Here/6-exam-focus.md): what the past papers repeat, what is likely next, and only the must-know answers for every unit.
+
 Official syllabus: [CSC367 on hamrocsit](https://hamrocsit.com/semester/sixth/ncc/syllabus/). Past questions: [question bank](https://hamrocsit.com/semester/sixth/ncc/question-bank/).
 
 | Unit guide | Hours | Past questions | Hard mock | Mock answers | Quick revision |
@@ -35,9 +37,9 @@ Every syllabus topic, unit by unit. Each topic has its concepts (long form first
 | 2. Intro to ASP.NET | [notes](Unit-2-Intro-ASPNET/7-hands-on-notes.md) | – | all |
 | 3. HTTP and ASP.NET Core | [notes](Unit-3-HTTP-and-ASPNET-Core/7-hands-on-notes.md) | §1–9 | Part 2, §10–14 |
 | 4. MVC applications | [notes](Unit-4-MVC-Applications/7-hands-on-notes.md) | §1–15: CRUD, binding, validation, PRG, DI | Part 2, §16–22 |
-| 5. Databases | [notes](Unit-5-Databases/7-hands-on-notes.md) | – | all |
-| 6. State management | [notes](Unit-6-State-Management/7-hands-on-notes.md) | – | all |
-| 7. Client side | [notes](Unit-7-Client-Side/7-hands-on-notes.md) | – | all |
+| 5. Databases | [notes](Unit-5-Databases/7-hands-on-notes.md) | §2–3: ADO.NET read, WHERE + parameters, insert, ExecuteScalar (MySQL in `learning/`) | §1 (adapter part), §4–9 |
+| 6. State management | [notes](Unit-6-State-Management/7-hands-on-notes.md) | §1–3, 5–7: stateless, session, TempData, cookies, query string/hidden field, P1→P2 (quiz) | §4 caching |
+| 7. Client side | [notes](Unit-7-Client-Side/7-hands-on-notes.md) | §2, 3, 5: why validate, jQuery validation + regex, SPA (quiz) | §1, 4, 6 |
 | 8. Security | [notes](Unit-8-Security/7-hands-on-notes.md) | – | all |
 | 9. Hosting and deployment | [notes](Unit-9-Hosting-Deployment/7-hands-on-notes.md) | – | all |
 
@@ -51,3 +53,5 @@ Every syllabus topic, unit by unit. Each topic has its concepts (long form first
 
 - [All past questions by year](00-Start-Here/3-all-past-questions.md)
 - [Final checklist](00-Start-Here/4-final-checklist.md)
+- [Exam focus: analysis + must-know answers](00-Start-Here/6-exam-focus.md)
+- [Units 2 and 9: exam focus](00-Start-Here/7-units-2-and-9-focus.md)
